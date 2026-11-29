@@ -1,5 +1,6 @@
 // ignore_for_file: sort_child_properties_last
 
+import 'package:flutter_sau_welcome_app/views/login_ui.dart';
 import 'package:material_ui/material_ui.dart';
 
 class HomeUi extends StatelessWidget {
@@ -56,7 +57,12 @@ class HomeUi extends StatelessWidget {
             ),
             ElevatedButton(
               onPressed: () {
-                
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const LoginUi(),
+                  ),
+                );
               },
               child: Text(
                 'Login',

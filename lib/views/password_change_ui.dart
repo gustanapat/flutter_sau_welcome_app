@@ -1,5 +1,6 @@
 // ignore_for_file: sort_child_properties_last
 
+import 'package:flutter_sau_welcome_app/views/home_ui.dart';
 import 'package:material_ui/material_ui.dart';
 
 class PasswordChangeUi extends StatelessWidget {
@@ -53,24 +54,30 @@ class PasswordChangeUi extends StatelessWidget {
               height: MediaQuery.of(context).size.height * 0.05,
             ),
             ElevatedButton(
-              onPressed: () {},
-              child: Text(
-                'Back to Login',
-                style: TextStyle(
-                  color: Colors.white,
+                onPressed: () {
+                  Navigator.pushReplacement(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const HomeUi(),
+                    ),
+                  );
+                },
+                child: Text(
+                  'Back to Login',
+                  style: TextStyle(
+                    color: Colors.white,
+                  ),
                 ),
-              ),
-              style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.black,
-                fixedSize: Size(
-                  MediaQuery.of(context).size.width * 0.80,
-                  55.0,
-                ),
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(10.0),
-                ), 
-              )
-            ),
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.black,
+                  fixedSize: Size(
+                    MediaQuery.of(context).size.width * 0.80,
+                    55.0,
+                  ),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(10.0),
+                  ),
+                )),
           ],
         ),
       ),
