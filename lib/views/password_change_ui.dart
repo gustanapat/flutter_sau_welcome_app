@@ -1,6 +1,6 @@
 // ignore_for_file: sort_child_properties_last
 
-import 'package:flutter_sau_welcome_app/views/home_ui.dart';
+import 'package:flutter_sau_welcome_app/views/login_ui.dart';
 import 'package:material_ui/material_ui.dart';
 
 class PasswordChangeUi extends StatelessWidget {
@@ -58,7 +58,7 @@ class PasswordChangeUi extends StatelessWidget {
                   Navigator.pushReplacement(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => const HomeUi(),
+                      builder: (context) => const LoginUi(),
                     ),
                   );
                 },
