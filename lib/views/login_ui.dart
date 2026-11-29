@@ -1,16 +1,17 @@
 // ignore_for_file: sort_child_properties_last
- 
+
 import 'package:flutter_sau_welcome_app/views/forgot_ui.dart';
+import 'package:flutter_sau_welcome_app/views/home_ui.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
- 
+
 class LoginUi extends StatefulWidget {
   const LoginUi({super.key});
- 
+
   @override
   State<LoginUi> createState() => _LoginUiState();
 }
- 
+
 class _LoginUiState extends State<LoginUi> {
   @override
   Widget build(BuildContext context) {
@@ -36,7 +37,12 @@ class _LoginUiState extends State<LoginUi> {
                         child: OutlinedButton(
                           onPressed: () {
                             // ย้อนกลับไปหน้าก่อนหน้า
-                            Navigator.pop(context);
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (context) => HomeUi(),
+                              ),
+                            );
                           },
                           child: Icon(
                             Icons.arrow_back_ios_new,
