@@ -37,7 +37,7 @@ class _LoginUiState extends State<LoginUi> {
                         child: OutlinedButton(
                           onPressed: () {
                             // ย้อนกลับไปหน้าก่อนหน้า
-                            Navigator.push(
+                            Navigator.pushReplacement(
                               context,
                               MaterialPageRoute(
                                 builder: (context) => HomeUi(),

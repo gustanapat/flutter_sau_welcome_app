@@ -55,11 +55,12 @@ class PasswordChangeUi extends StatelessWidget {
             ),
             ElevatedButton(
                 onPressed: () {
-                  Navigator.pushReplacement(
+                  Navigator.pushAndRemoveUntil(
                     context,
                     MaterialPageRoute(
                       builder: (context) => const LoginUi(),
                     ),
+                    (route) => false,
                   );
                 },
                 child: Text(
